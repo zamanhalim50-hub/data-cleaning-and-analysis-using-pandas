@@ -1,5 +1,5 @@
 # 📊 Pandas Data Analysis Project
-
+I practiced pandas here to learn how it helps to deal with data.
 ## 🧠 Overview
 This project demonstrates basic data analysis using Python Pandas. The goal is to understand how to load, clean, explore, and analyze real-world datasets.
 
